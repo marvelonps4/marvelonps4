@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Pradyumna Raj 👋
 
-<!--
-**marvelonps4/marvelonps4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student blending the worlds of **Data Science** and **Game Development**. I focus on writing clean, efficient code in C# and Python, building everything from interactive mechanics to data-driven insights.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack & Tools
+
+* **Languages:** C#, Python, SQL
+* **Engines & Frameworks:** Unity, Pandas, NumPy
+* **Interests:** Gameplay Programming, Data Analytics, Systems Design, AI
+
+---
+
+### 📈 Current Focus & Projects
+
+* 🎮 Developing modular game systems and procedural logic in C#
+* 📊 Analyzing datasets and automating workflows using Python
+* 🧠 Exploring how data science can optimize game design and balancing
+
+---
+
+### 🤝 Connect with me
+
+* **LinkedIn:** https://www.linkedin.com/in/pradyumna-raj-7887182b7/
+* **Discord:** marvelonps4
